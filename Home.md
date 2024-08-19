@@ -12,7 +12,7 @@ Der erste Schritt ist dabei immer das Laden einer Shiai-Turnier-Datei.
 Dazu kann der Knopf "Shiai-Datei öffnen" im oberen Bereich des Fensters genutzt werden.
 War das Laden erfolgreich, werden die grundlegenden Namen des geladenen Turniers angezeigt:
 
-![Screenshot](https://github.com/user-attachments/assets/17399f8f-a582-4af2-bf4e-48f810962e43)
+![Screenshot](img/home.jpg)
 
 Alle relevanten Daten werden in diesem Schritt geladen.
 Ändern sich Daten im Turnier (bspw. neue Kampfergebnisse), muss die Datei erneut geladen werden.
